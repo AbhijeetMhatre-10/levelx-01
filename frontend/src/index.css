@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, sans-serif;
+    color: #1c1c1c;
+    background-color: #ffffff;
+    scroll-behavior: smooth;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Smooth hide scrollbar for horizontal category rail */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Crisp skeleton shimmer */
+@keyframes zap-shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.shimmer {
+  background: linear-gradient(90deg, #f3f4f6 25%, #e5e7eb 50%, #f3f4f6 75%);
+  background-size: 200% 100%;
+  animation: zap-shimmer 1.4s ease-in-out infinite;
+}
+
+/* Subtle emerald-to-amber gradient badge for Recipe Rover */
+.rover-gradient {
+  background: linear-gradient(135deg, #ecfdf5 0%, #fef9c3 55%, #ffedd5 100%);
+}
+
+.rover-gradient-strong {
+  background: linear-gradient(135deg, #0c831f 0%, #16a34a 52%, #d97706 100%);
+}

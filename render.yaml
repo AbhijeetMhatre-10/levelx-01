@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: levelx-01
+    runtime: node
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health

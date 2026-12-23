@@ -1,0 +1,1 @@
+function wzrk_email_fetched(e){document.getElementById("email").value=e}function wzrk_email_subscription(e){var i="subscribed";0==e&&(i="unsubscribed"),alert("You've been "+i)}

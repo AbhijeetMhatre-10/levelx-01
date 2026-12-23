@@ -1,0 +1,786 @@
+{
+  "capture_path": null,
+  "capture_sha256": null,
+  "capture_kind": "page-inspection",
+  "source_evidence_id": "ev_55c2f8cf1c50acd13f5730a694dfabcbe29f818de6d95e6e880fa7dbd76b0bce",
+  "capture_completeness": {
+    "status": "policy_filtered",
+    "conditions": [
+      "attach_limited",
+      "policy_filtered"
+    ],
+    "policy_filtered_sections": [
+      "console_text",
+      "json_body_shapes",
+      "metadata",
+      "resources",
+      "scripts",
+      "storage_keys",
+      "websocket_shapes"
+    ],
+    "attach_limited_sections": [
+      "console_events",
+      "metadata",
+      "network_requests",
+      "websocket_connections",
+      "websocket_frames",
+      "workers"
+    ],
+    "truncated_sections": [],
+    "unavailable_sections": [],
+    "excluded": [
+      {
+        "section": "console_text",
+        "reason": "not_approved",
+        "count": null
+      },
+      {
+        "section": "json_body_shapes",
+        "reason": "not_approved",
+        "count": null
+      },
+      {
+        "section": "metadata",
+        "reason": "disallowed_origin",
+        "count": 66
+      },
+      {
+        "section": "resources",
+        "reason": "disallowed_origin",
+        "count": 29
+      },
+      {
+        "section": "scripts",
+        "reason": "disallowed_origin",
+        "count": 10
+      },
+      {
+        "section": "scripts",
+        "reason": "unattributed_origin",
+        "count": 27
+      },
+      {
+        "section": "storage_keys",
+        "reason": "not_approved",
+        "count": null
+      },
+      {
+        "section": "websocket_shapes",
+        "reason": "not_approved",
+        "count": null
+      }
+    ],
+    "dropped_events": {
+      "scripts": 0,
+      "network_requests": 0,
+      "console_events": 0,
+      "websocket_connections": 0,
+      "websocket_frames": 0,
+      "webmcp_tools": 0,
+      "timeline_events": 0,
+      "total": 0
+    }
+  },
+  "output_directory": "/Users/abhijeetmhatre/Downloads/levelx/blinkit-scripts",
+  "analysis_input": {
+    "input_path": "/Users/abhijeetmhatre/Downloads/levelx/blinkit-scripts/files",
+    "format": "directory"
+  },
+  "scripts": [
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_034e30dd0901e64e6038ab860f7891abe14fe88f091411b32a64c3f6ec1a9f4c",
+        "frame_id": "7863E968B35B968DC96CD37125722D59",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": "https://blinkit.com/scripts/utility.82a38c2acc8c5f57b460.js.map"
+      },
+      "url": "https://blinkit.com/scripts/utility.82a38c2acc8c5f57b460.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/f0f9d22c81053e0efdc50f5b1bf637a3c50c58be8c1c4d9fb711e70072bfd669/scripts/utility.82a38c2acc8c5f57b460.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "9b7f8783f90f0207f4272f937b41d132996284913f8c14f824970acd988b56ec",
+        "bytes": 130471,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_03fe40554680ea3ec15b3f05327128c425e02d3792f01685bce9198cb1f6211f",
+        "frame_id": "7863E968B35B968DC96CD37125722D59",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": "https://blinkit.com/7225.scripts/layout.517d30cfb07fd7d3112e.js.map"
+      },
+      "url": "https://blinkit.com/7225.scripts/layout.517d30cfb07fd7d3112e.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/f0f9d22c81053e0efdc50f5b1bf637a3c50c58be8c1c4d9fb711e70072bfd669/7225.scripts/layout.517d30cfb07fd7d3112e.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "36113af3d917ba5fbe2d68a57342d0405abbf8beda62253432ffd09baf4f3db0",
+        "bytes": 313316,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_0a1f8fd3ecfac38729b01187415249a4277f32468c14bd640e162e701a186d7d",
+        "frame_id": "7863E968B35B968DC96CD37125722D59",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": "https://blinkit.com/9398.scripts/layout-/home-/shell-/ProductsWrapper-/pdp-/tab-layout-/store-/recipe-/wallet-/OrderTrack-/categories-/recipes-/brands-/cart-/checkout-/WidgetisedLayout-/checkoutWallet-/paan-/UnsubscribeCT-/AirtelRedirectionPage-/print-/bill-view-/paymentRedirect-/ambulance-/notFound-.1f4cc9e0fba0a28540f6.js.map"
+      },
+      "url": "https://blinkit.com/9398.scripts/layout-/home-/shell-/ProductsWrapper-/pdp-/tab-layout-/store-/recipe-/wallet-/OrderTrack-/categories-/recipes-/brands-/cart-/checkout-/WidgetisedLayout-/checkoutWallet-/paan-/UnsubscribeCT-/AirtelRedirectionPage-/print-/bill-view-/paymentRedirect-/ambulance-/notFound-.1f4cc9e0fba0a28540f6.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/f0f9d22c81053e0efdc50f5b1bf637a3c50c58be8c1c4d9fb711e70072bfd669/9398.scripts/layout-/home-/shell-/ProductsWrapper-/pdp-/tab-layout-/store-/recipe-/wallet-/OrderTrack-/categories-/recipes-/brands-/cart-/checkout-/WidgetisedLayout-/checkoutWallet-/paan-/UnsubscribeCT-/AirtelRedirectionPage-/print-/bill-view-/paymentRedirect-/ambulance-/notFound-.1f4cc9e0fba0a28540f6.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "c2e741d756fef8b6b72465e9aad9184ed2518aeee71382cea66d12d4d4dae271",
+        "bytes": 33010,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_0b575a619e84d3cfae3f07b89085cb15c99ee53910821efcc3329c6e1b35217a",
+        "frame_id": "7863E968B35B968DC96CD37125722D59",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": "https://blinkit.com/1017.scripts/layout-/home-/ProductsWrapper-/pdp-/tab-layout-/store-/recipe-/wallet-/OrderTrack-/cart-/checkout-/WidgetisedLayout-/paan-/print-.5c60cc23e0112febe01b.js.map"
+      },
+      "url": "https://blinkit.com/1017.scripts/layout-/home-/ProductsWrapper-/pdp-/tab-layout-/store-/recipe-/wallet-/OrderTrack-/cart-/checkout-/WidgetisedLayout-/paan-/print-.5c60cc23e0112febe01b.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/f0f9d22c81053e0efdc50f5b1bf637a3c50c58be8c1c4d9fb711e70072bfd669/1017.scripts/layout-/home-/ProductsWrapper-/pdp-/tab-layout-/store-/recipe-/wallet-/OrderTrack-/cart-/checkout-/WidgetisedLayout-/paan-/print-.5c60cc23e0112febe01b.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "2ab7aca5fc9e17904fdc1275bbdc8570f4d6f43be3b36b7c0fdd3b7ad4037b2e",
+        "bytes": 144426,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_0d7bb193375530ae8bbcbf6c0be78be6900e512352497aa1a1af4f0f132f00af",
+        "frame_id": "7863E968B35B968DC96CD37125722D59",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": "https://blinkit.com/1615.scripts/layout-.080dfba37d4b65f44a29.js.map"
+      },
+      "url": "https://blinkit.com/1615.scripts/layout-.080dfba37d4b65f44a29.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/f0f9d22c81053e0efdc50f5b1bf637a3c50c58be8c1c4d9fb711e70072bfd669/1615.scripts/layout-.080dfba37d4b65f44a29.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "e2db2919a62e8069c3b333bfa83721bd77b5778dba043b228d4e187caddca556",
+        "bytes": 720455,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_10bc47c6ad38bda401e902d411f7d89a8bef2dc3d80e6f018c0f7739f0e64005",
+        "frame_id": "7863E968B35B968DC96CD37125722D59",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": "https://blinkit.com/8721.scripts/layout-/OrderTrack-.7575f0598de28c0b5a88.js.map"
+      },
+      "url": "https://blinkit.com/8721.scripts/layout-/OrderTrack-.7575f0598de28c0b5a88.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/f0f9d22c81053e0efdc50f5b1bf637a3c50c58be8c1c4d9fb711e70072bfd669/8721.scripts/layout-/OrderTrack-.7575f0598de28c0b5a88.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "026a1110fab627ad42df6d988d5743314e928ab779cb62edf7ab909dd402bc37",
+        "bytes": 114280,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_1f5dbecf741120ed62a09add251e699db2a2cb4232519ed133f9949ac8c016ed",
+        "frame_id": "7863E968B35B968DC96CD37125722D59",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": "https://blinkit.com/scripts/main.82a38c2acc8c5f57b460.js.map"
+      },
+      "url": "https://blinkit.com/scripts/main.82a38c2acc8c5f57b460.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/f0f9d22c81053e0efdc50f5b1bf637a3c50c58be8c1c4d9fb711e70072bfd669/scripts/main.82a38c2acc8c5f57b460.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "ae0b432c367c80a9c232c93e416b49c6ddd9aed90e70f16f5b485b3700e1ff0d",
+        "bytes": 334448,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_2b9f9cf88c9167e7ab96fcdbaa5c92fa3701fe66f7229a1a4ed0224443c7fd49",
+        "frame_id": "7863E968B35B968DC96CD37125722D59",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": "https://blinkit.com/1356.scripts/layout-/home-/ProductsWrapper-/pdp-/tab-layout-/store-/recipe-/wallet-/OrderTrack-/cart-/WidgetisedLayout-/paan-/print-/ambulance-.e3eb49d99d527b9ce511.js.map"
+      },
+      "url": "https://blinkit.com/1356.scripts/layout-/home-/ProductsWrapper-/pdp-/tab-layout-/store-/recipe-/wallet-/OrderTrack-/cart-/WidgetisedLayout-/paan-/print-/ambulance-.e3eb49d99d527b9ce511.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/f0f9d22c81053e0efdc50f5b1bf637a3c50c58be8c1c4d9fb711e70072bfd669/1356.scripts/layout-/home-/ProductsWrapper-/pdp-/tab-layout-/store-/recipe-/wallet-/OrderTrack-/cart-/WidgetisedLayout-/paan-/print-/ambulance-.e3eb49d99d527b9ce511.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "7b3e119d0b139f598db148e1b7da415fe88862a5880cda2e02c2eb090f22ffe9",
+        "bytes": 1212309,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_2c49ee3187299236401efee58cf7f9cb5fe29248acdf26aa86c5fc84bfe13362",
+        "frame_id": "7863E968B35B968DC96CD37125722D59",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": "https://blinkit.com/scripts/sentryvendor.82a38c2acc8c5f57b460.js.map"
+      },
+      "url": "https://blinkit.com/scripts/sentryvendor.82a38c2acc8c5f57b460.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/f0f9d22c81053e0efdc50f5b1bf637a3c50c58be8c1c4d9fb711e70072bfd669/scripts/sentryvendor.82a38c2acc8c5f57b460.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "a1ef936d8298d2a57d345994a7c182c0a779d4d4e5b5924851c643dea0504d6c",
+        "bytes": 80727,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_301497808a4d77412d640100daaa671d549ecfdb028ec9175f2eb4f47a4eb1c2",
+        "frame_id": "7863E968B35B968DC96CD37125722D59",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": "https://blinkit.com/scripts/vendor.82a38c2acc8c5f57b460.js.map"
+      },
+      "url": "https://blinkit.com/scripts/vendor.82a38c2acc8c5f57b460.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/f0f9d22c81053e0efdc50f5b1bf637a3c50c58be8c1c4d9fb711e70072bfd669/scripts/vendor.82a38c2acc8c5f57b460.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "b62e26ec73bb19fe59313e1c8a3d03c327df4f4f22fdfd5f91cb6eb1f71a66fb",
+        "bytes": 3167,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_3d16e981ef3d8e3f13a9d2c54ee5c0335cd8c990342d6f85aa8e8415129f1c7b",
+        "frame_id": "7863E968B35B968DC96CD37125722D59",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": "https://blinkit.com/701.scripts/layout-/home-/ProductsWrapper-/store-/recipe-/wallet-/OrderTrack-/WidgetisedLayout-/paan-/print-.f89e0512290f5cc6c4b3.js.map"
+      },
+      "url": "https://blinkit.com/701.scripts/layout-/home-/ProductsWrapper-/store-/recipe-/wallet-/OrderTrack-/WidgetisedLayout-/paan-/print-.f89e0512290f5cc6c4b3.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/f0f9d22c81053e0efdc50f5b1bf637a3c50c58be8c1c4d9fb711e70072bfd669/701.scripts/layout-/home-/ProductsWrapper-/store-/recipe-/wallet-/OrderTrack-/WidgetisedLayout-/paan-/print-.f89e0512290f5cc6c4b3.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "0b3ac115446560c1b6b88994858ffa0fd691a70c27fa3734e451d53ea1505e85",
+        "bytes": 14357,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_3e8f9596247fa0782b06bd4ad2f5eb3a356af2b7dad6b14149f4480eecef7fa9",
+        "frame_id": "7863E968B35B968DC96CD37125722D59",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": "https://blinkit.com/9879.scripts/layout-/home-/ProductsWrapper-/pdp-/tab-layout-/store-/recipe-/wallet-/OrderTrack-/cart-/checkout-/WidgetisedLayout-/checkoutWallet-/paan-/print-.345ebbe478ff5ec1634a.js.map"
+      },
+      "url": "https://blinkit.com/9879.scripts/layout-/home-/ProductsWrapper-/pdp-/tab-layout-/store-/recipe-/wallet-/OrderTrack-/cart-/checkout-/WidgetisedLayout-/checkoutWallet-/paan-/print-.345ebbe478ff5ec1634a.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/f0f9d22c81053e0efdc50f5b1bf637a3c50c58be8c1c4d9fb711e70072bfd669/9879.scripts/layout-/home-/ProductsWrapper-/pdp-/tab-layout-/store-/recipe-/wallet-/OrderTrack-/cart-/checkout-/WidgetisedLayout-/checkoutWallet-/paan-/print-.345ebbe478ff5ec1634a.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "934a0d9552e65c2c7e4d3b10f3e12a91ac5fa098816078ee6269c62d4193bc02",
+        "bytes": 21398,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_400b7a52b3d47f77b1d5ad36e180f107334d27032eccbf0fbd4286ce9425178a",
+        "frame_id": "7863E968B35B968DC96CD37125722D59",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": "https://blinkit.com/7992.scripts/layout-/home-/pdp-/tab-layout-/store-/wallet-/cart-/WidgetisedLayout-/paan-/print-.92236faf1fdb441c674f.js.map"
+      },
+      "url": "https://blinkit.com/7992.scripts/layout-/home-/pdp-/tab-layout-/store-/wallet-/cart-/WidgetisedLayout-/paan-/print-.92236faf1fdb441c674f.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/f0f9d22c81053e0efdc50f5b1bf637a3c50c58be8c1c4d9fb711e70072bfd669/7992.scripts/layout-/home-/pdp-/tab-layout-/store-/wallet-/cart-/WidgetisedLayout-/paan-/print-.92236faf1fdb441c674f.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "000b9742e412552ed40f5c9fb8b9f6fce770525f36118088ad4dbe95e596306c",
+        "bytes": 26923,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_438e7529a654fa2db2d72b2b77b7017766a1f34573ce8478913623389433dc05",
+        "frame_id": "7863E968B35B968DC96CD37125722D59",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": "https://blinkit.com/424.scripts/layout-/home-/ProductsWrapper-/pdp-/tab-layout-/store-/recipe-/wallet-/OrderTrack-/cart-/WidgetisedLayout-/paan-/print-.fa6c56886ed703780beb.js.map"
+      },
+      "url": "https://blinkit.com/424.scripts/layout-/home-/ProductsWrapper-/pdp-/tab-layout-/store-/recipe-/wallet-/OrderTrack-/cart-/WidgetisedLayout-/paan-/print-.fa6c56886ed703780beb.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/f0f9d22c81053e0efdc50f5b1bf637a3c50c58be8c1c4d9fb711e70072bfd669/424.scripts/layout-/home-/ProductsWrapper-/pdp-/tab-layout-/store-/recipe-/wallet-/OrderTrack-/cart-/WidgetisedLayout-/paan-/print-.fa6c56886ed703780beb.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "0fbaff51549cf42cb670f5b26278904b858f0e7ddf2fc9572faa26e406e943b4",
+        "bytes": 87577,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_5b2e940aea2e3dfe7ad493de76ba6c17e623d13dc5d6393999b6b3378fa45576",
+        "frame_id": "7863E968B35B968DC96CD37125722D59",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": "https://blinkit.com/3789.scripts/layout-/pdp-/wallet-/OrderTrack-/cart-/checkout-.e29e7a3a8a0486d68e63.js.map"
+      },
+      "url": "https://blinkit.com/3789.scripts/layout-/pdp-/wallet-/OrderTrack-/cart-/checkout-.e29e7a3a8a0486d68e63.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/f0f9d22c81053e0efdc50f5b1bf637a3c50c58be8c1c4d9fb711e70072bfd669/3789.scripts/layout-/pdp-/wallet-/OrderTrack-/cart-/checkout-.e29e7a3a8a0486d68e63.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "350fcb4dd18a168a55bc0c15d00d34ad6f843e3a592236f028a061a134513ec7",
+        "bytes": 18148,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_5ed3a6df7c44fbc25736232262cae8510a4315cefaedb034346cf71117f309a5",
+        "frame_id": "7863E968B35B968DC96CD37125722D59",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": "https://blinkit.com/5465.scripts/layout-/home-/ProductsWrapper-/pdp-/tab-layout-/store-/wallet-/cart-/WidgetisedLayout-/paan-/print-.89385e875e8344b9d456.js.map"
+      },
+      "url": "https://blinkit.com/5465.scripts/layout-/home-/ProductsWrapper-/pdp-/tab-layout-/store-/wallet-/cart-/WidgetisedLayout-/paan-/print-.89385e875e8344b9d456.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/f0f9d22c81053e0efdc50f5b1bf637a3c50c58be8c1c4d9fb711e70072bfd669/5465.scripts/layout-/home-/ProductsWrapper-/pdp-/tab-layout-/store-/wallet-/cart-/WidgetisedLayout-/paan-/print-.89385e875e8344b9d456.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "01ca5ea1583f2578cd4e099254218b790a15fb2c1711291780b5cd34b97631d8",
+        "bytes": 9965,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_60e63ac7ad183ff04a8b580b90955ff0197e0e3a21653c0a5c94f31453b9cff5",
+        "frame_id": "7863E968B35B968DC96CD37125722D59",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": "https://blinkit.com/5177.scripts/home.222d61bd50f73efbad58.js.map"
+      },
+      "url": "https://blinkit.com/5177.scripts/home.222d61bd50f73efbad58.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/f0f9d22c81053e0efdc50f5b1bf637a3c50c58be8c1c4d9fb711e70072bfd669/5177.scripts/home.222d61bd50f73efbad58.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "6362667980068d8e2535cdd43bbd768bfe055d9f2acfca8c65a54a018771d47a",
+        "bytes": 18915,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_701a416e6b13358b1fd4d8378503ed4c0f261349154ad36f367c21a724c496d1",
+        "frame_id": "7863E968B35B968DC96CD37125722D59",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://blinkit.com/",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-18-e79fd9e974a663bd195235667ef04ddd410236801803f35c4a75b4dd20488e92.js",
+        "layout": "isolated",
+        "layout_reason": "URL path is not an ordinary portable JavaScript module path.",
+        "sha256": "51e758d17cce936a3f58906228265acabe20cdad113b93c6196f2066bf6d3936",
+        "bytes": 294,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_76fdc996dddb3a84932167cca5b7cd7326dc801663b133c9dc496a80b3d92bdb",
+        "frame_id": "7863E968B35B968DC96CD37125722D59",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://blinkit.com/",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-19-a009c841df86eb96962dd2d5086f08edd6cc620a5d46da01085fdce3faf1d37f.js",
+        "layout": "isolated",
+        "layout_reason": "URL path is not an ordinary portable JavaScript module path.",
+        "sha256": "bd353c2fbb3aeea8c5f8ad45f5a9cb82087de43fd0b660560e9b4a6925a3479e",
+        "bytes": 176,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_82a44e8aad689ac713151d827c10bd756a7b4e169d3860a3a8c0cc7972b6b179",
+        "frame_id": "7863E968B35B968DC96CD37125722D59",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": "https://blinkit.com/7363.scripts/layout-/ProductsWrapper-/assistCart-/pdp-/tab-layout-/recipe-/print-/ambulance-.4e7395cc6adda2b730ff.js.map"
+      },
+      "url": "https://blinkit.com/7363.scripts/layout-/ProductsWrapper-/assistCart-/pdp-/tab-layout-/recipe-/print-/ambulance-.4e7395cc6adda2b730ff.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/f0f9d22c81053e0efdc50f5b1bf637a3c50c58be8c1c4d9fb711e70072bfd669/7363.scripts/layout-/ProductsWrapper-/assistCart-/pdp-/tab-layout-/recipe-/print-/ambulance-.4e7395cc6adda2b730ff.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "8d321c48e0fc3a7ff93c2130757db7ddb25c78105d425dd19a2b62f97a215041",
+        "bytes": 17123,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_9d1a5e0c59431d3ceb218520564a7e0743ea37edb774509406d71a4e9ff1a84a",
+        "frame_id": "7863E968B35B968DC96CD37125722D59",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": "https://blinkit.com/9737.scripts/layout-/home-/ProductsWrapper-/pdp-/store-/wallet-/cart-/WidgetisedLayout-/paan-/print-.a403ced7e8de33171588.js.map"
+      },
+      "url": "https://blinkit.com/9737.scripts/layout-/home-/ProductsWrapper-/pdp-/store-/wallet-/cart-/WidgetisedLayout-/paan-/print-.a403ced7e8de33171588.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/f0f9d22c81053e0efdc50f5b1bf637a3c50c58be8c1c4d9fb711e70072bfd669/9737.scripts/layout-/home-/ProductsWrapper-/pdp-/store-/wallet-/cart-/WidgetisedLayout-/paan-/print-.a403ced7e8de33171588.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "2d6c923d219f339c0a8ccc351123cb325f0bb53d7421833e39a80b97bd466cb4",
+        "bytes": 50531,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_b6ef4fc971e90e06f8c757fbba32797ec87d20ab1cf41afda56f22122f8d06f1",
+        "frame_id": "7863E968B35B968DC96CD37125722D59",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://blinkit.com/",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-22-f3bc6ce926893b56bf46476c0c33eeee469d14488cad205dda57339e07872e38.js",
+        "layout": "isolated",
+        "layout_reason": "URL path is not an ordinary portable JavaScript module path.",
+        "sha256": "3eaaf73095732c43c7088fd67c1651199670487b26c8cfc5730915edf7881728",
+        "bytes": 348,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_bb53af6e194dd5bcf9d48fc8df1125298304f37878df6f8b0380783002a1fe09",
+        "frame_id": "7863E968B35B968DC96CD37125722D59",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": "https://blinkit.com/847.scripts/layout-/wallet-/cart-/checkout-.61552b64fa9b7cdfffed.js.map"
+      },
+      "url": "https://blinkit.com/847.scripts/layout-/wallet-/cart-/checkout-.61552b64fa9b7cdfffed.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/f0f9d22c81053e0efdc50f5b1bf637a3c50c58be8c1c4d9fb711e70072bfd669/847.scripts/layout-/wallet-/cart-/checkout-.61552b64fa9b7cdfffed.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "c9b2b3026e9d8edf385186586b2ff8a86df11bc72e5c69a70c78fd9a864a2ce6",
+        "bytes": 51849,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_bfd8586a48a14fe941aeb7dcfce96e961c5398bf9b5205fe291568ff37422cf8",
+        "frame_id": "7863E968B35B968DC96CD37125722D59",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": "https://blinkit.com/1737.scripts/layout-/store-/paan-/print-.4f8306af3adeea25a6a6.js.map"
+      },
+      "url": "https://blinkit.com/1737.scripts/layout-/store-/paan-/print-.4f8306af3adeea25a6a6.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/f0f9d22c81053e0efdc50f5b1bf637a3c50c58be8c1c4d9fb711e70072bfd669/1737.scripts/layout-/store-/paan-/print-.4f8306af3adeea25a6a6.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "a2bb5701a6e617eb504c95939ee52ffc1dbbf45cf7aef216b682de3b992d5f4b",
+        "bytes": 22024,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_c3078d6d63556d2ae0c584c07336ab8b776938d23b339d377b2229f9b57e1537",
+        "frame_id": "7863E968B35B968DC96CD37125722D59",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": "https://blinkit.com/scripts/reactvendor.82a38c2acc8c5f57b460.js.map"
+      },
+      "url": "https://blinkit.com/scripts/reactvendor.82a38c2acc8c5f57b460.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/f0f9d22c81053e0efdc50f5b1bf637a3c50c58be8c1c4d9fb711e70072bfd669/scripts/reactvendor.82a38c2acc8c5f57b460.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "a0f07a693632043fb2a8d0645153eb8ebe4a4017183c2d606361af13db6fbae2",
+        "bytes": 177331,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_c86d1e27a2a7ff4963b060844f3bf2ed035f4e127507b010c375c84efbbd1871",
+        "frame_id": "7863E968B35B968DC96CD37125722D59",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": "https://blinkit.com/scripts/main-.82a38c2acc8c5f57b460.js.map"
+      },
+      "url": "https://blinkit.com/scripts/main-.82a38c2acc8c5f57b460.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/f0f9d22c81053e0efdc50f5b1bf637a3c50c58be8c1c4d9fb711e70072bfd669/scripts/main-.82a38c2acc8c5f57b460.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "e1415d08a90795a33eb26963129f4cd10f430cda24b5be4206a208b88dafda97",
+        "bytes": 109633,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_d0483445472242efa4bd36652a8d919fa63d524eb60bf5873f60661d153e3bfb",
+        "frame_id": "7863E968B35B968DC96CD37125722D59",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://blinkit.com/",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-27-3c4ef6387a853b1537093272616444588630a6749f014af599a61958de557d18.js",
+        "layout": "isolated",
+        "layout_reason": "URL path is not an ordinary portable JavaScript module path.",
+        "sha256": "0a334b769b0c73651ab6b57b53b3b8fda945dde42c869250098563f016eb0849",
+        "bytes": 12428,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_e22cd511ae4334a3dc7e1ebe07931b971f5c1e14e74042eeb49537b20a3ce2db",
+        "frame_id": "7863E968B35B968DC96CD37125722D59",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": "https://blinkit.com/9501.scripts/layout-/wallet-/cart-.176dbf316e45db759bb9.js.map"
+      },
+      "url": "https://blinkit.com/9501.scripts/layout-/wallet-/cart-.176dbf316e45db759bb9.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/f0f9d22c81053e0efdc50f5b1bf637a3c50c58be8c1c4d9fb711e70072bfd669/9501.scripts/layout-/wallet-/cart-.176dbf316e45db759bb9.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "c97898d97eb089bcea7bc948533f6423e7f3568b2c34fe16fa5db1e0fc529e15",
+        "bytes": 77095,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_e26013ee64e69498aa8cac488ba79c43a40d41327ff7cbe579c232171ea0fcbc",
+        "frame_id": "7863E968B35B968DC96CD37125722D59",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": "https://blinkit.com/433.scripts/layout-/wallet-/OrderTrack-.f58d1c7b4f9bd12c999a.js.map"
+      },
+      "url": "https://blinkit.com/433.scripts/layout-/wallet-/OrderTrack-.f58d1c7b4f9bd12c999a.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/f0f9d22c81053e0efdc50f5b1bf637a3c50c58be8c1c4d9fb711e70072bfd669/433.scripts/layout-/wallet-/OrderTrack-.f58d1c7b4f9bd12c999a.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "5ab89289bff303a39141752825b5b939972c8a4092735166580143f92c50c021",
+        "bytes": 16840,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_e775ce3b348553349e9a43add58e00f342fef96ad867a3f51443689cd2df6709",
+        "frame_id": "7863E968B35B968DC96CD37125722D59",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": "https://blinkit.com/148.scripts/layout-/home-/pdp-/store-/wallet-/cart-/WidgetisedLayout-/paan-/print-.06db97cee41909daad0c.js.map"
+      },
+      "url": "https://blinkit.com/148.scripts/layout-/home-/pdp-/store-/wallet-/cart-/WidgetisedLayout-/paan-/print-.06db97cee41909daad0c.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/f0f9d22c81053e0efdc50f5b1bf637a3c50c58be8c1c4d9fb711e70072bfd669/148.scripts/layout-/home-/pdp-/store-/wallet-/cart-/WidgetisedLayout-/paan-/print-.06db97cee41909daad0c.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "3d94eca5e94563943b4e5dab4bb95da5c4ad0a18f45832ee5f6b2315fd5d52e7",
+        "bytes": 306278,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_f1befc11c0a981cdc5da74a0f6aa183a654399c6b3d8c2bf5b9494eaf362eb9f",
+        "frame_id": "7863E968B35B968DC96CD37125722D59",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://blinkit.com/",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-31-e777e7306039e81407fe510aa5c408ef53611af274e6fda69a7abce241e9b9ab.js",
+        "layout": "isolated",
+        "layout_reason": "URL path is not an ordinary portable JavaScript module path.",
+        "sha256": "0eb441f77981fdc7ecff64f60fbfe87cd8ca704e373d0c87de24beb4c77ab51a",
+        "bytes": 37,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    }
+  ],
+  "limitations": [
+    "Observation starts when REA attaches; prior network and console activity is unavailable.",
+    "Worker targets are a final inventory snapshot, not worker-session observation. Their attached flag describes any debugging client; this page-session collector does not observe worker network, console, or script events, and short-lived workers may be absent from the snapshot.",
+    "Raw network headers, bodies, cookies, storage values, console objects, and WebSocket payloads are never retained; explicitly requested primitive console text is retained verbatim, while payload captures retain value-free shapes.",
+    "Source maps are reported only as declarative URLs and are not fetched.",
+    "URL-less scripts and console events without an allowed source URL are excluded because their origin cannot be proven.",
+    "CDP discovery could not establish the target's debugger attachment state.",
+    "Only script bytes retained in this capture are exported. Sources are not refetched or executed, and a response or Debugger source does not prove execution.",
+    "Ordinary unambiguous URL paths preserve relative module layouts by origin, including case-distinct spellings. Query variants, exact path collisions, file/directory prefixes, inline sources, and unrepresentable paths are isolated. A case-distinct pair is isolated only when the destination filesystem cannot store both spellings; the record names that pair. Browser module relationships of isolated paths remain unknown.",
+    "Local JavaScript analysis does not implement browser import maps, root-relative URL resolution, remote URL loading, or browser runtime behavior. It may strip import queries and fragments; isolated variants are not canonical targets.",
+    "Source-map declarations are retained as metadata. No source maps or missing dependencies are fetched or reconstructed.",
+    "Scenario response bytes preserve the output of Playwright's Response.body() API; any source-body provenance caveat from the capture is retained in this manifest. Debugger sources are the exposed text encoded as UTF-8. Redacted bytes are exported exactly as retained, and may no longer parse as JavaScript."
+  ]
+}

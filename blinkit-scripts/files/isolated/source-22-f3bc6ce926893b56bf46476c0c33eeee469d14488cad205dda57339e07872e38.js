@@ -1,0 +1,1 @@
+!function(){const t=new URL(window.location.href);let e=!1;["wbraid","gclid","gbraid","fbclid","msclkid","ttclid","dclid"].forEach((c=>{const n=t.searchParams.get(c);n&&function(t){const e=decodeURIComponent(t);return!/^[A-Za-z0-9_-]{25,}={0,2}$/.test(e)}(n)&&(t.searchParams.delete(c),e=!0)})),e&&window.history.replaceState({},"",t.toString())}()
